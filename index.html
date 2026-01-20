@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PassMind | Auditoría Híbrida</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/jpg" href="lock.jpg" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Pass<span>Mind</span></h1>
+      <p>Simulador de Auditoría: Diccionario vs. Potencia Bruta</p>
+
+      <div class="input-group">
+        <input
+          type="password"
+          id="passwordInput"
+          oninput="analyzePassword()"
+          placeholder="Analizar contraseña..."
+        />
+        <button id="toggleView">🔒</button>
+      </div>
+
+      <div class="results">
+        <div class="card" id="dictCard">
+          <h3>Ataque Diccionario</h3>
+          <p id="dictionaryResult">Esperando...</p>
+        </div>
+        <div class="card" id="bruteCard">
+          <h3>Fuerza Bruta (4090)</h3>
+          <p id="bruteForceResult">Esperando...</p>
+        </div>
+      </div>
+
+      <div class="card-entropy">
+        <h3>Entropía Técnica: <span id="entropyResult">0 bits</span></h3>
+      </div>
+
+      <div
+        id="suggestionBox"
+        style="
+          display: none;
+          margin-top: 20px;
+          padding: 15px;
+          background: rgba(16, 185, 129, 0.1);
+          border: 1px solid #10b981;
+          border-radius: 8px;
+        "
+      >
+        <p
+          style="
+            color: #10b981;
+            font-size: 0.75rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin: 0;
+          "
+        >
+          Sugerencia de Grado Militar:
+        </p>
+        <p
+          id="suggestionText"
+          style="
+            font-family: monospace;
+            color: #fff;
+            font-size: 1.1rem;
+            margin: 8px 0 0 0;
+          "
+        ></p>
+      </div>
+
+      <div class="warning-box">
+        <p>
+          <strong>Análisis Híbrido:</strong> Compara patrones comunes frente a
+          resistencia por hardware (100 GH/s).
+        </p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

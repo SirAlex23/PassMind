@@ -1,0 +1,115 @@
+:root {
+  --bg: #0a0b10;
+  --card: #161b22;
+  --primary: #00ff88;
+  --text: #ffffff;
+  --danger: #ff4d4d;
+  --warning: #ffcc00;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: var(--card);
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+}
+
+h1 span {
+  color: var(--primary);
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin: 1.5rem 0;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #30363d;
+  background: #0d1117;
+  color: white;
+  font-size: 1.1rem;
+}
+
+.results {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 1rem;
+}
+
+.card {
+  background: #0d1117;
+  padding: 15px;
+  border-radius: 10px;
+  border-bottom: 3px solid #30363d;
+}
+
+.card h3 {
+  font-size: 0.8rem;
+  color: #8b949e;
+  margin: 0 0 5px 0;
+}
+.card p {
+  font-weight: bold;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.card-entropy {
+  background: #0d1117;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.card-entropy h3 {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.warning-box {
+  font-size: 0.75rem;
+  color: #8b949e;
+  border-top: 1px solid #30363d;
+  padding-top: 1rem;
+}
+
+/* Estilo base del botón del ojo */
+#toggleView {
+  background: #30363d; /* Gris por defecto (oculto) */
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 45px;
+}
+
+/* Clase cuando la contraseña es VISIBLE */
+#toggleView.visible {
+  background: #ffffff; /* Fondo blanco */
+  color: #000000; /* Icono negro para contraste */
+}
